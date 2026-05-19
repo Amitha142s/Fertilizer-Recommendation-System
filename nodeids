@@ -1,0 +1,5 @@
+[
+  "test_flask.py::test_home",
+  "test_flask.py::test_predict_endpoint",
+  "test_predict.py::test_model_prediction"
+]
